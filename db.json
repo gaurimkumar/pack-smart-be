@@ -1,0 +1,1005 @@
+{
+  "tripDatas": [
+    {
+      "destination": "new york",
+      "departureDate": "2026-10-27",
+      "returnDate": "2026-10-29",
+      "travellers": 1,
+      "tripType": "Business",
+      "activities": [
+        "Business Meetings"
+      ],
+      "packingPreference": "Regular Packing",
+      "notes": "",
+      "id": 13
+    },
+    {
+      "destination": "Munnar",
+      "departureDate": "2026-12-06",
+      "returnDate": "2026-12-08",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-08",
+      "duration": 2,
+      "travellers": 1,
+      "tripType": "Mountains",
+      "activities": [
+        "Hiking",
+        "Camping"
+      ],
+      "packingPreference": "Light Packing",
+      "notes": "",
+      "id": 18
+    },
+    {
+      "destination": "Munnar",
+      "departureDate": "2026-12-06",
+      "returnDate": "2026-12-08",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-08",
+      "duration": 2,
+      "travellers": 1,
+      "tripType": "Mountains",
+      "activities": [
+        "Hiking",
+        "Camping"
+      ],
+      "packingPreference": "Light Packing",
+      "notes": "",
+      "id": 19
+    },
+    {
+      "destination": "Kashmir",
+      "departureDate": "2026-12-08",
+      "returnDate": "2026-12-10",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-10",
+      "duration": 2,
+      "travellers": 1,
+      "tripType": "Mountains",
+      "activities": [
+        "Hiking",
+        "Camping",
+        "Sightseeing"
+      ],
+      "packingPreference": "Light Packing",
+      "notes": "",
+      "id": 20
+    }
+  ],
+  "packingItems": [
+    {
+      "name": "T-shirts / Tops",
+      "category": "Clothing",
+      "quantity": 6,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 109
+    },
+    {
+      "name": "Sleepwear",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 110
+    },
+    {
+      "name": "Toothbrushes",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.03,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 111
+    },
+    {
+      "name": "Toothpaste",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Share if suitable",
+      "packed": false,
+      "tripId": "13",
+      "id": 112
+    },
+    {
+      "name": "Bottoms / Trousers",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.35,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 113
+    },
+    {
+      "name": "Shampoo / Body Wash",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 114
+    },
+    {
+      "name": "Phone and Chargers",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 115
+    },
+    {
+      "name": "Travel Documents",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Check IDs, tickets and bookings",
+      "packed": false,
+      "tripId": "13",
+      "id": 116
+    },
+    {
+      "name": "Wallet and Payment Cards",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 117
+    },
+    {
+      "name": "Everyday Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.7,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 118
+    },
+    {
+      "name": "Reusable Water Bottle",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 119
+    },
+    {
+      "name": "Small Day Bag",
+      "category": "Miscellaneous",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 120
+    },
+    {
+      "name": "Formal Outfits",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.5,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 121
+    },
+    {
+      "name": "Underwear",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.05,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 122
+    },
+    {
+      "name": "Laptop and Charger",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 1.5,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 123
+    },
+    {
+      "name": "Notebook and Pen",
+      "category": "Miscellaneous",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 124
+    },
+    {
+      "name": "Meeting Documents",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "13",
+      "id": 125
+    },
+    {
+      "name": "T-shirts / Tops",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.2,
+      "notes": "",
+      "packed": true,
+      "tripId": "18",
+      "id": 205,
+      "bag": "Backpack"
+    },
+    {
+      "name": "Underwear",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.05,
+      "notes": "",
+      "packed": true,
+      "tripId": "18",
+      "id": 206
+    },
+    {
+      "name": "Bottoms / Trousers",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.35,
+      "notes": "",
+      "packed": true,
+      "tripId": "18",
+      "id": 207,
+      "bag": "Cabin Bag"
+    },
+    {
+      "name": "Sleepwear",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": true,
+      "tripId": "18",
+      "id": 208
+    },
+    {
+      "name": "Toothbrushes",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.03,
+      "notes": "",
+      "packed": true,
+      "tripId": "18",
+      "id": 209
+    },
+    {
+      "name": "Toothpaste",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Share if suitable",
+      "packed": false,
+      "tripId": "18",
+      "id": 210
+    },
+    {
+      "name": "Shampoo / Body Wash",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 211
+    },
+    {
+      "name": "Phone and Chargers",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 212
+    },
+    {
+      "name": "Travel Documents",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Check IDs, tickets and bookings",
+      "packed": false,
+      "tripId": "18",
+      "id": 213
+    },
+    {
+      "name": "Wallet and Payment Cards",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 214
+    },
+    {
+      "name": "Everyday Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.7,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 215
+    },
+    {
+      "name": "Reusable Water Bottle",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 216
+    },
+    {
+      "name": "Small Day Bag",
+      "category": "Miscellaneous",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 217
+    },
+    {
+      "name": "Warm Layers / Jacket",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.6,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 218
+    },
+    {
+      "name": "Trekking Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.8,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 219
+    },
+    {
+      "name": "Rain Protection",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 220
+    },
+    {
+      "name": "Warm Socks",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 221
+    },
+    {
+      "name": "Warm Hat / Cap",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 222
+    },
+    {
+      "name": "First-Aid Kit",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 223
+    },
+    {
+      "name": "Torch / Flashlight",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "18",
+      "id": 224
+    },
+    {
+      "name": "T-shirts / Tops",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 225
+    },
+    {
+      "name": "Toothpaste",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Share if suitable",
+      "packed": false,
+      "tripId": "19",
+      "id": 226
+    },
+    {
+      "name": "Shampoo / Body Wash",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 227
+    },
+    {
+      "name": "Phone and Chargers",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 228
+    },
+    {
+      "name": "Travel Documents",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Check IDs, tickets and bookings",
+      "packed": false,
+      "tripId": "19",
+      "id": 229
+    },
+    {
+      "name": "Wallet and Payment Cards",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 230
+    },
+    {
+      "name": "Bottoms / Trousers",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.35,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 231
+    },
+    {
+      "name": "Underwear",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.05,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 232
+    },
+    {
+      "name": "Sleepwear",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 233
+    },
+    {
+      "name": "Toothbrushes",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.03,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 234
+    },
+    {
+      "name": "Everyday Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.7,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 235
+    },
+    {
+      "name": "Reusable Water Bottle",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 236
+    },
+    {
+      "name": "Small Day Bag",
+      "category": "Miscellaneous",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 237
+    },
+    {
+      "name": "Warm Layers / Jacket",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.6,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 238
+    },
+    {
+      "name": "Trekking Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.8,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 239
+    },
+    {
+      "name": "Rain Protection",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 240
+    },
+    {
+      "name": "Warm Socks",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 241
+    },
+    {
+      "name": "Warm Hat / Cap",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 242
+    },
+    {
+      "name": "First-Aid Kit",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 243
+    },
+    {
+      "name": "Torch / Flashlight",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 244
+    },
+    {
+      "name": "Insect Repellent",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": false,
+      "tripId": "19",
+      "id": 245
+    },
+    {
+      "name": "T-shirts / Tops",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.2,
+      "notes": "",
+      "packed": true,
+      "tripId": "20",
+      "id": 246,
+      "bag": "Main Suitcase"
+    },
+    {
+      "name": "Bottoms / Trousers",
+      "category": "Clothing",
+      "quantity": 2,
+      "weight": 0.35,
+      "notes": "",
+      "packed": true,
+      "tripId": "20",
+      "id": 247
+    },
+    {
+      "name": "Underwear",
+      "category": "Clothing",
+      "quantity": 3,
+      "weight": 0.05,
+      "notes": "",
+      "packed": true,
+      "tripId": "20",
+      "id": 248,
+      "bag": "Main Suitcase"
+    },
+    {
+      "name": "Sleepwear",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 249
+    },
+    {
+      "name": "Toothbrushes",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.03,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 250,
+      "bag": "Backpack"
+    },
+    {
+      "name": "Toothpaste",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Share if suitable",
+      "packed": false,
+      "tripId": "20",
+      "id": 251
+    },
+    {
+      "name": "Shampoo / Body Wash",
+      "category": "Toiletries",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 252,
+      "bag": "Unassigned"
+    },
+    {
+      "name": "Phone and Chargers",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 253,
+      "bag": "Cabin Bag"
+    },
+    {
+      "name": "Travel Documents",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "Check IDs, tickets and bookings",
+      "packed": true,
+      "tripId": "20",
+      "id": 254
+    },
+    {
+      "name": "Wallet and Payment Cards",
+      "category": "Travel Documents",
+      "quantity": 1,
+      "weight": 0.1,
+      "notes": "",
+      "packed": true,
+      "tripId": "20",
+      "id": 255,
+      "bag": "Main Suitcase"
+    },
+    {
+      "name": "Everyday Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.7,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 256,
+      "bag": "Main Suitcase"
+    },
+    {
+      "name": "Reusable Water Bottle",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 257
+    },
+    {
+      "name": "Small Bag",
+      "category": "Miscellaneous",
+      "quantity": 2,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 258
+    },
+    {
+      "name": "Warm Layers / Jacket",
+      "category": "Clothing",
+      "quantity": 1,
+      "weight": 0.6,
+      "notes": "",
+      "packed": true,
+      "tripId": "20",
+      "id": 259
+    },
+    {
+      "name": "Trekking Shoes",
+      "category": "Footwear",
+      "quantity": 1,
+      "weight": 0.8,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 260,
+      "bag": "Cabin Bag"
+    },
+    {
+      "name": "Rain Protection",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.25,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 261
+    },
+    {
+      "name": "First-Aid Kit",
+      "category": "Activity Essentials",
+      "quantity": 1,
+      "weight": 0.3,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 262
+    },
+    {
+      "name": "Torch / Flashlight",
+      "category": "Electronics",
+      "quantity": 1,
+      "weight": 0.2,
+      "notes": "",
+      "packed": false,
+      "tripId": "20",
+      "id": 263
+    }
+  ],
+  "beforeLeaveTasks": [
+    {
+      "tripId": "13",
+      "title": "Confirm travel bookings",
+      "category": "Logistics",
+      "deadline": "Before departure",
+      "notes": "Check your transport and accommodation bookings for new york.",
+      "completed": false,
+      "id": 1
+    },
+    {
+      "tripId": "13",
+      "title": "Check travel documents",
+      "category": "Documents",
+      "deadline": "1–2 days before",
+      "notes": "Keep your tickets, identification, and required travel documents ready.",
+      "completed": false,
+      "id": 2
+    },
+    {
+      "tripId": "13",
+      "title": "Check your itinerary",
+      "category": "Logistics",
+      "deadline": "1 day before",
+      "notes": "Review your travel dates, destination details, and planned activities for new york.",
+      "completed": false,
+      "id": 3
+    },
+    {
+      "tripId": "13",
+      "title": "Charge electronic devices",
+      "category": "Electronics",
+      "deadline": "Before departure",
+      "notes": "Charge your phone, laptop, camera, and other devices you plan to carry.",
+      "completed": false,
+      "id": 4
+    },
+    {
+      "tripId": "13",
+      "title": "Pack chargers and adapters",
+      "category": "Electronics",
+      "deadline": "Before departure",
+      "notes": "Check your chargers, power bank, cables, and destination-specific adapters.",
+      "completed": false,
+      "id": 5
+    },
+    {
+      "tripId": "13",
+      "title": "Prepare personal essentials",
+      "category": "Personal",
+      "deadline": "Before departure",
+      "notes": "Check toiletries, medicines you normally use, and other personal essentials.",
+      "completed": false,
+      "id": 6
+    },
+    {
+      "tripId": "13",
+      "title": "Secure your home",
+      "category": "Home",
+      "deadline": "Before leaving",
+      "notes": "Check lights, appliances, doors, windows, and anything that needs attention at home.",
+      "completed": false,
+      "id": 7
+    },
+    {
+      "tripId": "13",
+      "title": "Check weather and baggage",
+      "category": "Logistics",
+      "deadline": "1 day before",
+      "notes": "Review the weather in new york and confirm your baggage allowance.",
+      "completed": false,
+      "id": 8
+    },
+    {
+      "tripId": "13",
+      "title": "Prepare work materials",
+      "category": "Electronics",
+      "deadline": "1 day before",
+      "notes": "Check your laptop, presentation files, meeting schedule, and work documents.",
+      "completed": false,
+      "id": 9
+    },
+    {
+      "tripId": "13",
+      "title": "Passport",
+      "category": "Logistics",
+      "deadline": "Before departure",
+      "notes": "Take passport",
+      "completed": false,
+      "id": 10
+    },
+    {
+      "tripId": "20",
+      "title": "Confirm travel bookings",
+      "category": "Logistics",
+      "deadline": "Before departure",
+      "notes": "Check your transport and accommodation bookings for Kashmir.",
+      "completed": true,
+      "id": 11
+    },
+    {
+      "tripId": "20",
+      "title": "Check travel documents",
+      "category": "Documents",
+      "deadline": "1–2 days before",
+      "notes": "Keep your tickets, identification, and required travel documents ready.",
+      "completed": true,
+      "id": 12
+    },
+    {
+      "tripId": "20",
+      "title": "Check your itinerary",
+      "category": "Logistics",
+      "deadline": "1 day before",
+      "notes": "Review your travel dates, destination details, and planned activities for Kashmir.",
+      "completed": false,
+      "id": 13
+    },
+    {
+      "tripId": "20",
+      "title": "Charge electronic devices",
+      "category": "Electronics",
+      "deadline": "Before departure",
+      "notes": "Charge your phone, laptop, camera, and other devices you plan to carry.",
+      "completed": false,
+      "id": 14
+    },
+    {
+      "tripId": "20",
+      "title": "Pack chargers and adapters",
+      "category": "Electronics",
+      "deadline": "Before departure",
+      "notes": "Check your chargers, power bank, cables, and destination-specific adapters.",
+      "completed": false,
+      "id": 15
+    },
+    {
+      "tripId": "20",
+      "title": "Secure your home",
+      "category": "Home",
+      "deadline": "Before leaving",
+      "notes": "Check lights, appliances, doors, windows, and anything that needs attention at home.",
+      "completed": false,
+      "id": 17
+    },
+    {
+      "tripId": "20",
+      "title": "Check weather and baggage",
+      "category": "Logistics",
+      "deadline": "1 day before",
+      "notes": "Review the weather in Kashmir and confirm your baggage allowance.",
+      "completed": false,
+      "id": 18
+    },
+    {
+      "tripId": "20",
+      "title": "Bootle",
+      "category": "Logistics",
+      "deadline": "Before departure",
+      "notes": "",
+      "completed": true,
+      "id": 19
+    }
+  ]
+}
